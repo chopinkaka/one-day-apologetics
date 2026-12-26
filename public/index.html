@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>one-day-apologetics</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#a3182a">
+<meta name="theme-color" content="#860d24">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
 /* 성경책 옆면의 붉은 책배를 화면 윗부분의 색으로 쓴다 */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#17110f);--ink:light-dark(#1b1413,#f3ebe8);--sub:light-dark(#6a5c59,#b5a5a0);--red:light-dark(#a3182a,#8a1524);--on:#fff;--onsub:#f6cfd2;--link:light-dark(#a3182a,#ff9a9f);--line:light-dark(#e6dcda,#3a2d2a);--soft:light-dark(#f8efee,#241a18);--gold:light-dark(#8a6413,#e2bd68)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110f);--ink:light-dark(#1b1413,#f3ebe8);--sub:light-dark(#6a5c59,#b5a5a0);--red:light-dark(#860d24,#720b1f);--on:#fff;--onsub:#f6cfd2;--link:light-dark(#860d24,#ff9aa5);--line:light-dark(#e6dcda,#3a2d2a);--soft:light-dark(#f8efee,#241a18);--gold:light-dark(#8a6413,#e2bd68)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -33,7 +33,7 @@ a{color:var(--link);text-underline-offset:3px}
 <body>
 
 <style>
-#app{min-height:100%;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+#app{min-height:100%;padding-bottom:calc(102px + env(safe-area-inset-bottom,0px))}
 header{background:var(--red);color:var(--on);padding:calc(22px + env(safe-area-inset-top,0px)) 0 26px}
 header .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15px;color:var(--onsub)}
 header .top b{color:var(--on);font-weight:700}
@@ -51,13 +51,19 @@ header p{margin-top:12px;color:var(--onsub)}
 <style>
 nav{position:fixed;inset:auto 0 0 0;background:var(--bg);border-top:1px solid var(--line);z-index:5;padding-bottom:env(safe-area-inset-bottom,0px)}
 nav div{max-width:700px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
-nav a{display:grid;place-items:center;min-height:58px;text-decoration:none;color:var(--sub);font-size:15px;font-weight:500;position:relative}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav a[aria-current=page] svg{stroke-width:2.2}
+nav a{display:grid;place-items:center;align-content:center;gap:3px;min-height:64px;text-decoration:none;color:var(--sub);font-size:13px;line-height:1.3;font-weight:500;position:relative}
 nav a[aria-current=page]{color:var(--link);font-weight:700;box-shadow:inset 0 3px 0 var(--link)}
-nav em{font-style:normal;background:var(--red);color:#fff;border-radius:10px;font-size:13px;line-height:20px;min-width:20px;text-align:center;padding:0 5px;margin-left:5px}
+nav em{position:absolute;top:5px;left:calc(50% + 7px);font-style:normal;background:var(--red);color:#fff;border-radius:10px;font-size:13px;line-height:18px;min-width:18px;text-align:center;padding:0 4px}
 nav span{display:flex;align-items:center}
 </style>
 <nav aria-label="화면"><div id="nav">
-<a href="#today"><span>오늘</span></a><a href="#all"><span>과정</span></a><a href="#review"><span>복습</span></a><a href="#record"><span>기록</span></a>
+<a href="#today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.500-.5 8 1.500 2.500-2 5-2.500 8-1.500v13c-3-1-5.500-.5-8 1.500-2.500-2-5-2.500-8-1.500z"/><path d="M12 7v13"/></svg><span>오늘</span></a>
+<a href="#all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6H20M9.500 12H20M9.500 18H20"/><path d="m3.500 6 1.200 1.200L7 4.800M3.500 12l1.200 1.200L7 10.800M4.500 18H6"/></svg><span>과정</span></a>
+<a href="#review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12a7.500 7.500 0 1 0 2.400-5.500L4.500 8.700"/><path d="M4.500 4v4.700h4.700M12 8v4.200l2.800 1.800"/></svg><span>복습</span></a>
+<a href="#record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.200L16.200 4.600a1.900 1.900 0 0 1 2.700 0l.5.5a1.900 1.900 0 0 1 0 2.700L8.200 19z"/><path d="m14 6.800 3.200 3.200M13 20h7"/></svg><span>기록</span></a>
+
 </div></nav>
 
 <style>
@@ -100,7 +106,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border:solid var(--link);border-width:0 2px 2px 0;transform:rotate(45deg)}
 details[open] summary::after{transform:rotate(-135deg)}
 details p{padding-bottom:18px}
-#toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;width:max-content;max-width:88vw}
+#toast{position:fixed;left:50%;bottom:82px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;width:max-content;max-width:88vw}
 #toast.on{opacity:1}
 </style>
 <div id="toast" role="status"></div>
@@ -632,7 +638,7 @@ function restore(txt){const j=JSON.parse(txt.slice(txt.indexOf('{'),txt.lastInde
 const TABS=['today','all','review','record'];let cur='today',drawn=0,sw=null;
 function draw(top){drawn=day0(Date.now());const h=location.hash.slice(1)||'today',m=h.match(/^(day|again)-(\d+)$/),d=m&&D[m[2]-1];let tab=V[h]?h:'today';
  if(d){if(m[1]==='again'&&(live(d.id).length)){study(d,'review');tab='review'}else{study(d,'s');tab='all'}}else V[tab]();
- cur=tab;const q=dues().length;document.querySelectorAll('#nav a').forEach(a=>{const k=a.hash.slice(1);k===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(k==='review')a.firstChild.innerHTML='복습'+(q?`<em>${q}</em>`:'')});
+ cur=tab;const q=dues().length;document.querySelectorAll('#nav a').forEach(a=>{const k=a.hash.slice(1);k===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(k==='review')a.querySelector('span').innerHTML='복습'+(q?`<em>${q}</em>`:'')});
  if(top)scrollTo(0,0)}
 let undo;
 addEventListener('click',ev=>{const b=ev.target.closest('button[data-a]');if(!b)return;const{a,id,m}=b.dataset,d=D.find(x=>x.id===id);
