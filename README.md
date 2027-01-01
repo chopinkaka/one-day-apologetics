@@ -10,7 +10,7 @@
 
 ## 구조
 
-`public/`이 그대로 배포됩니다. 빌드 과정은 없습니다. 내용은 `public/index.html` 안의 `A`(변증), `F`(기초), `Q`(후속 질문)에 있습니다. 기록이 순서에 묶여 있으므로 새 질문은 배열 끝에 추가하세요.
+`public/`이 그대로 배포됩니다. `main`에 올리면 `.github/workflows/pages.yml`이 https://chopinkaka.github.io/one-day-apologetics/ 로 올립니다. 빌드 과정은 없습니다. 내용은 `public/index.html` 안의 `A`(변증), `F`(기초), `Q`(후속 질문)에 있습니다. 기록이 순서에 묶여 있으므로 새 질문은 배열 끝에 추가하세요.
 
 로컬에서 보기: `python3 -m http.server -d public`
 
