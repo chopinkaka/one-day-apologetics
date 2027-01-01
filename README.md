@@ -16,4 +16,4 @@
 
 ## 복음 카드
 
-`public/cards/01.png`–`11.png`는 “우리를 찾아오신 하나님” 카드입니다. 과정 화면 맨 위에서 열고(`#gospel`), 글과 함께 읽을 책은 `index.html`의 `G`에 있습니다. 카드 이미지를 바꾸면 `public/sw.js`의 캐시 이름(`haru-v4`)도 올려야 합니다.
+`public/cards/01.png`–`11.png`는 “우리를 찾아오신 하나님” 카드입니다. 과정 화면 맨 위에서 열고(`#gospel`), 글과 함께 읽을 책은 `index.html`의 `G`에 있습니다. 카드 이미지를 바꾸면 `public/sw.js`의 캐시 이름(`haru-v5`)도 올려야 합니다.
